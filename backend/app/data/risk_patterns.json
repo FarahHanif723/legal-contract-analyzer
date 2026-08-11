@@ -1,0 +1,282 @@
+[
+  {
+    "id": "CP001",
+    "clause_type": "Kill Fee / Cancellation Compensation",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "Client can cancel the project at any time without notice, and the freelancer receives no payment for work already completed.",
+      "risk_level": "high",
+      "why_risky": "Freelancer may have already invested significant time and effort. Without a kill fee or partial payment clause, all that work goes uncompensated."
+    },
+    "fair_version": {
+      "pattern": "If the client cancels after work has started, the freelancer is entitled to payment for work completed up to that point (e.g., 50% if project is halfway done), plus a kill fee covering time already blocked.",
+      "why_fair": "Protects the freelancer's time investment and discourages clients from cancelling carelessly."
+    }
+  },
+  {
+    "id": "CP002",
+    "clause_type": "Revisions Policy",
+    "category": "Scope Control",
+    "risky_version": {
+      "pattern": "The contract allows the client an unlimited number of revisions with no cap or additional charge.",
+      "risk_level": "high",
+      "why_risky": "Can lead to scope creep where the freelancer keeps working indefinitely on the same project without extra compensation, effectively lowering their hourly rate over time."
+    },
+    "fair_version": {
+      "pattern": "Contract includes 2-3 rounds of revisions within the agreed scope; additional revisions are billed at a specified hourly or per-round rate.",
+      "why_fair": "Gives the client reasonable flexibility while protecting the freelancer from endless unpaid rework."
+    }
+  },
+  {
+    "id": "CP003",
+    "clause_type": "Intellectual Property (IP) Ownership",
+    "category": "Ownership Rights",
+    "risky_version": {
+      "pattern": "All intellectual property, including drafts, concepts, and unused work, transfers to the client upon creation with no mention of payment timing.",
+      "risk_level": "high",
+      "why_risky": "If IP transfers before full payment is made, the client could use the work without ever completing payment, since the freelancer no longer legally owns it."
+    },
+    "fair_version": {
+      "pattern": "IP transfers to the client only upon full and final payment. Until then, all rights remain with the freelancer.",
+      "why_fair": "Ties ownership transfer directly to payment, giving the freelancer leverage to ensure they get paid."
+    }
+  },
+  {
+    "id": "CP004",
+    "clause_type": "Payment Timeline",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "Contract does not specify a clear payment due date, or uses vague language like 'payment upon client satisfaction.'",
+      "risk_level": "high",
+      "why_risky": "'Client satisfaction' is subjective and can be used to indefinitely delay or avoid payment."
+    },
+    "fair_version": {
+      "pattern": "Payment is due within a fixed period after invoicing (e.g., 'Net 15 from invoice date'), tied to clearly defined milestones rather than subjective satisfaction.",
+      "why_fair": "Removes ambiguity and gives both sides a clear, enforceable payment schedule."
+    }
+  },
+  {
+    "id": "CP005",
+    "clause_type": "Late Payment Penalty",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "No mention of any penalty or interest if the client pays late.",
+      "risk_level": "medium",
+      "why_risky": "Without a penalty clause, clients have little incentive to pay on time, and freelancers have no leverage to encourage timely payment."
+    },
+    "fair_version": {
+      "pattern": "Late payments incur an interest charge (e.g., 1.5% per month) on the overdue amount after the due date.",
+      "why_fair": "Creates a financial incentive for the client to pay promptly and compensates the freelancer for delays."
+    }
+  },
+  {
+    "id": "CP006",
+    "clause_type": "Termination Rights",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "Only the client has the right to terminate the contract early; the freelancer has no equivalent right to exit.",
+      "risk_level": "high",
+      "why_risky": "Traps the freelancer in an unfavorable working relationship even if the client becomes unresponsive, abusive, or fails to provide necessary materials."
+    },
+    "fair_version": {
+      "pattern": "Both parties may terminate the contract with reasonable written notice (e.g., 14 days), with payment due for work completed to date.",
+      "why_fair": "Gives both sides an equal, predictable exit path without penalizing either party unfairly."
+    }
+  },
+  {
+    "id": "CP007",
+    "clause_type": "Non-Compete Clause",
+    "category": "Freelancer Freedom",
+    "risky_version": {
+      "pattern": "Freelancer is barred from working with competitors or in the same industry for an extended period after the contract ends, with no additional compensation for this restriction.",
+      "risk_level": "medium",
+      "why_risky": "Limits the freelancer's ability to earn a living, especially problematic for freelancers who rely on a niche industry for most of their work."
+    },
+    "fair_version": {
+      "pattern": "Non-compete is narrow in scope (specific direct competitors only), short in duration (3-6 months), and does not restrict the freelancer's general industry work.",
+      "why_fair": "Protects the client's legitimate interest without unreasonably blocking the freelancer's livelihood."
+    }
+  },
+  {
+    "id": "CP008",
+    "clause_type": "Confidentiality Duration",
+    "category": "Freelancer Freedom",
+    "risky_version": {
+      "pattern": "Confidentiality obligations extend indefinitely with no end date.",
+      "risk_level": "low",
+      "why_risky": "Indefinite obligations can be overly restrictive and hard to comply with long-term."
+    },
+    "fair_version": {
+      "pattern": "Confidentiality obligations apply for a reasonable, defined period after the contract ends (e.g., 2-3 years).",
+      "why_fair": "Still protects sensitive client information while giving the freelancer a clear end point."
+    }
+  },
+  {
+    "id": "CP009",
+    "clause_type": "Liability Cap",
+    "category": "Risk Protection",
+    "risky_version": {
+      "pattern": "Freelancer is made fully liable for any damages, including indirect or consequential damages, with no cap on liability.",
+      "risk_level": "high",
+      "why_risky": "Uncapped liability exposes the freelancer to financial risk far beyond what they were paid for the project."
+    },
+    "fair_version": {
+      "pattern": "Liability is capped at the total value of the contract, and indirect or consequential damages are explicitly excluded.",
+      "why_fair": "Limits the freelancer's financial exposure to a predictable, reasonable amount."
+    }
+  },
+  {
+    "id": "CP010",
+    "clause_type": "Scope of Work Definition",
+    "category": "Scope Control",
+    "risky_version": {
+      "pattern": "Deliverables are described in vague terms (e.g., 'design a website') without specifics on number of pages, features, or deadlines.",
+      "risk_level": "medium",
+      "why_risky": "Vague scope leads to disputes over what is 'included' in the project, often resulting in unpaid extra work."
+    },
+    "fair_version": {
+      "pattern": "Scope lists specific deliverables, exact quantities (e.g., '5-page website with 3 revision rounds'), and explicitly states what is out of scope.",
+      "why_fair": "Prevents disputes by making expectations clear and measurable for both sides upfront."
+    }
+  },
+  {
+    "id": "CP011",
+    "clause_type": "Auto-Renewal Terms",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "Contract automatically renews for another term unless the freelancer actively cancels within a short, easy-to-miss window.",
+      "risk_level": "medium",
+      "why_risky": "Freelancers can get locked into unwanted extended commitments simply by missing a notification deadline."
+    },
+    "fair_version": {
+      "pattern": "Renewal requires active written confirmation from both parties, or at minimum a generous notice period (30+ days) with an advance reminder.",
+      "why_fair": "Ensures continuation of the contract is a conscious choice, not a default trap."
+    }
+  },
+  {
+    "id": "CP012",
+    "clause_type": "Expense Reimbursement",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "Freelancer must cover project-related expenses (software licenses, stock images, travel) with no reimbursement clause.",
+      "risk_level": "low",
+      "why_risky": "Unreimbursed expenses effectively reduce the freelancer's earnings from the project."
+    },
+    "fair_version": {
+      "pattern": "Pre-approved project expenses are reimbursed by the client within a set timeframe, with receipts provided.",
+      "why_fair": "Ensures the freelancer isn't personally subsidizing costs that benefit the client's project."
+    }
+  },
+  {
+    "id": "CP013",
+    "clause_type": "Dispute Resolution",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "Contract does not specify how disputes will be resolved (mediation, arbitration, jurisdiction).",
+      "risk_level": "low",
+      "why_risky": "Without a defined process, resolving disagreements can become costly and legally complicated, especially across different cities/countries."
+    },
+    "fair_version": {
+      "pattern": "Contract specifies a clear dispute resolution process (e.g., mediation first, then arbitration) and names the governing jurisdiction.",
+      "why_fair": "Gives both parties a predictable, lower-cost path to resolving disagreements."
+    }
+  },
+  {
+    "id": "CP014",
+    "clause_type": "Work-for-Hire Compensation",
+    "category": "Ownership Rights",
+    "risky_version": {
+      "pattern": "Engagement is labeled 'work-for-hire' giving the client full ownership, but the pay rate does not reflect a full buyout of rights.",
+      "risk_level": "medium",
+      "why_risky": "Freelancers may unknowingly give up rights to reuse their own work in a portfolio or resell similar concepts, without being compensated for that loss."
+    },
+    "fair_version": {
+      "pattern": "If full rights transfer is required, the rate is adjusted to reflect a full buyout, or the freelancer retains rights to display the work in their portfolio.",
+      "why_fair": "Compensates the freelancer fairly for giving up all future rights to their own creative work."
+    }
+  },
+  {
+    "id": "CP015",
+    "clause_type": "Indemnification",
+    "category": "Risk Protection",
+    "risky_version": {
+      "pattern": "Freelancer must indemnify (protect from legal claims) the client for any issue, but the client has no equivalent obligation to the freelancer.",
+      "risk_level": "medium",
+      "why_risky": "Places disproportionate legal risk on the freelancer, even for issues that may be the client's fault (e.g., client-provided content that infringes copyright)."
+    },
+    "fair_version": {
+      "pattern": "Indemnification is mutual — each party protects the other only for issues directly caused by their own actions or materials.",
+      "why_fair": "Distributes legal risk fairly based on who actually caused the problem."
+    }
+  },
+  {
+    "id": "CP016",
+    "clause_type": "Upfront Deposit",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "Contract requires 100% of work to be delivered before any payment is made, with no upfront deposit.",
+      "risk_level": "medium",
+      "why_risky": "Puts all financial risk on the freelancer if the client disappears or refuses to pay after delivery."
+    },
+    "fair_version": {
+      "pattern": "A deposit of 30-50% is paid upfront before work begins, with the remainder paid on completion or at agreed milestones.",
+      "why_fair": "Shares financial risk between both parties and shows the client's commitment to the project."
+    }
+  },
+  {
+    "id": "CP017",
+    "clause_type": "Ownership of Unused Concepts",
+    "category": "Ownership Rights",
+    "risky_version": {
+      "pattern": "Contract claims ownership over all concepts and drafts shown to the client, even ones that were rejected and never used.",
+      "risk_level": "low",
+      "why_risky": "Freelancers often reuse stylistic elements or unused concepts in future projects; losing rights to rejected work is unusually restrictive."
+    },
+    "fair_version": {
+      "pattern": "Only the final, accepted deliverable transfers ownership to the client; rejected concepts and drafts remain with the freelancer.",
+      "why_fair": "Lets the freelancer retain and reuse creative work that the client never actually used."
+    }
+  },
+  {
+    "id": "CP018",
+    "clause_type": "Scope Change Process",
+    "category": "Scope Control",
+    "risky_version": {
+      "pattern": "Client can change project requirements at any point during the engagement without adjusting timeline or payment.",
+      "risk_level": "high",
+      "why_risky": "Allows indefinite scope creep, forcing the freelancer to redo work or add new work without additional compensation or time."
+    },
+    "fair_version": {
+      "pattern": "Scope changes require a formal change-request process, where new requirements are documented and billed or timelined separately.",
+      "why_fair": "Keeps scope changes transparent and ensures the freelancer is compensated for extra work."
+    }
+  },
+  {
+    "id": "CP019",
+    "clause_type": "Ownership of Pre-Existing Tools/Assets",
+    "category": "Ownership Rights",
+    "risky_version": {
+      "pattern": "Contract claims ownership over the freelancer's pre-existing tools, code libraries, templates, or frameworks used to complete the project.",
+      "risk_level": "medium",
+      "why_risky": "Freelancers often reuse their own general-purpose tools/frameworks across multiple clients; losing rights to these can prevent them from working efficiently on future projects."
+    },
+    "fair_version": {
+      "pattern": "Client owns only the final, custom deliverable. Freelancer retains ownership of any pre-existing tools, frameworks, or generic components used to build it, granting the client a license to use them as part of the delivered work.",
+      "why_fair": "Lets the freelancer keep reusing their own general tools across clients while still giving the client full usable rights to their specific project."
+    }
+  },
+  {
+    "id": "CP020",
+    "clause_type": "Force Majeure",
+    "category": "Risk Protection",
+    "risky_version": {
+      "pattern": "No force majeure clause exists, meaning the freelancer is held to strict deadlines and obligations even during events outside their control (natural disasters, internet outages, medical emergencies).",
+      "risk_level": "low",
+      "why_risky": "Freelancer could be penalized or sued for delays caused by circumstances they cannot control."
+    },
+    "fair_version": {
+      "pattern": "Contract includes a force majeure clause excusing delays caused by events beyond either party's reasonable control, with a process to renegotiate the timeline.",
+      "why_fair": "Protects both parties from unfair penalties when unforeseeable events disrupt the project."
+    }
+  }
+]
