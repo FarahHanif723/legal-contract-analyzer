@@ -13,3 +13,6 @@ frontend/**/dist/
 # General
 .DS_Store
 .vscode/
+# Test files
+test_contract.pdf
+test_contract.docx
