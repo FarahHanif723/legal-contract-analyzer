@@ -16,3 +16,5 @@ frontend/**/dist/
 # Test files
 test_contract.pdf
 test_contract.docx
+
+backend/temp_uploads/
