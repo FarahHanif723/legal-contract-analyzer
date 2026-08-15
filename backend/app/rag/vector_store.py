@@ -2,38 +2,37 @@ import chromadb
 from sentence_transformers import SentenceTransformer
 import json
 
-# Load the embedding model , this converts text into numbers (vectors)
 embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
-
-# Setup ChromaDB , saves data locally in a folder called chroma_db
 chroma_client = chromadb.PersistentClient(path="./chroma_db")
-
-# Create (or get existing) collection where we store all risk patterns
 collection = chroma_client.get_or_create_collection(name="risk_patterns")
 
+# Map each contract type to its data file
+CONTRACT_TYPE_FILES = {
+    "freelance": "app/data/freelance_risk_patterns.json",
+    "rent": "app/data/rent_risk_patterns.json",
+    "nda": "app/data/nda_risk_patterns.json",
+    "employment": "app/data/employment_risk_patterns.json",
+}
 
-def load_risk_patterns(json_path: str = "app/data/freelance_risk_patterns.json"):
-    """Load the risk patterns from our JSON knowledge base file."""
-    with open(json_path, "r", encoding="utf-8") as f: # Use UTF-8 encoding to correctly read text, including special characters
-        patterns = json.load(f) # Load the JSON data and convert it into a Python object
-    return patterns
+
+def load_risk_patterns(json_path: str):
+    """Load risk patterns from a given JSON file."""
+    with open(json_path, "r", encoding="utf-8") as f:
+        return json.load(f)
 
 
-def build_vector_store():
+def build_vector_store_for_type(contract_type: str, json_path: str):
     """
-    Convert each risk pattern into an embedding and store it in ChromaDB.
-    Each entry gets a 'contract_type' label so that later, when we add
-    more contract types (rent, NDA, etc), we can filter correctly.
+    Convert each risk pattern (for one contract type) into an embedding
+    and store it in ChromaDB, tagged with its contract_type.
     """
-    patterns = load_risk_patterns()
-    contract_type = "freelance"  # this file currently only has freelance patterns
+    patterns = load_risk_patterns(json_path)
 
     documents = []
     metadatas = []
     ids = []
 
     for pattern in patterns:
-        # Store the RISKY version as one entry
         documents.append(pattern["risky_version"]["pattern"])
         metadatas.append({
             "clause_type": pattern["clause_type"],
@@ -43,9 +42,8 @@ def build_vector_store():
             "explanation": pattern["risky_version"]["why_risky"],
             "contract_type": contract_type
         })
-        ids.append(pattern["id"] + "_risky")
+        ids.append(f"{contract_type}_{pattern['id']}_risky")
 
-        # Store the FAIR version as a separate entry
         documents.append(pattern["fair_version"]["pattern"])
         metadatas.append({
             "clause_type": pattern["clause_type"],
@@ -54,12 +52,10 @@ def build_vector_store():
             "explanation": pattern["fair_version"]["why_fair"],
             "contract_type": contract_type
         })
-        ids.append(pattern["id"] + "_fair")
+        ids.append(f"{contract_type}_{pattern['id']}_fair")
 
-    # Convert all documents into embeddings at once
     embeddings = embedding_model.encode(documents).tolist()
 
-    # Save everything into ChromaDB
     collection.add(
         documents=documents,
         embeddings=embeddings,
@@ -67,8 +63,15 @@ def build_vector_store():
         ids=ids
     )
 
-    print(f"Stored {len(documents)} pattern entries in ChromaDB (contract_type: {contract_type}).")
+    print(f"Stored {len(documents)} entries for contract_type: {contract_type}")
+
+
+def build_all_vector_stores():
+    """Load and store risk patterns for every contract type."""
+    for contract_type, json_path in CONTRACT_TYPE_FILES.items():
+        build_vector_store_for_type(contract_type, json_path)
+    print("\nAll contract types loaded into ChromaDB.")
 
 
 if __name__ == "__main__":
-    build_vector_store()
+    build_all_vector_stores()

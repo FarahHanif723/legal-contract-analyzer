@@ -1,0 +1,142 @@
+[
+  {
+    "id": "NDA001",
+    "clause_type": "Confidentiality Duration",
+    "category": "Obligations",
+    "risky_version": {
+      "pattern": "The confidentiality obligations continue indefinitely with no end date, even for information that becomes publicly available through no fault of the receiving party.",
+      "risk_level": "high",
+      "why_risky": "Indefinite obligations, especially covering information that later becomes public knowledge, are overly broad and hard to comply with long-term."
+    },
+    "fair_version": {
+      "pattern": "Confidentiality obligations last for a defined period (e.g., 2-5 years) and automatically exclude information that becomes publicly available through no breach of the agreement.",
+      "why_fair": "Provides a reasonable, enforceable timeframe and standard carve-outs for public information."
+    }
+  },
+  {
+    "id": "NDA002",
+    "clause_type": "Definition of Confidential Information",
+    "category": "Scope Control",
+    "risky_version": {
+      "pattern": "Confidential information is defined so broadly that it includes any information shared, whether or not it was marked confidential or reasonably understood to be sensitive.",
+      "risk_level": "high",
+      "why_risky": "Overly broad definitions make it nearly impossible to know what can and cannot be shared, creating constant risk of unintentional breach."
+    },
+    "fair_version": {
+      "pattern": "Confidential information is limited to material that is clearly marked as confidential, or that a reasonable person would understand to be sensitive given the context.",
+      "why_fair": "Gives both parties clarity on what is actually protected under the agreement."
+    }
+  },
+  {
+    "id": "NDA003",
+    "clause_type": "One-Sided Obligations",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "Only the receiving party has confidentiality obligations; the disclosing party has no reciprocal duty even if they receive sensitive information in return.",
+      "risk_level": "medium",
+      "why_risky": "If both parties will be exchanging sensitive information, a one-way NDA leaves one side unprotected."
+    },
+    "fair_version": {
+      "pattern": "The NDA is mutual, with both parties bound by the same confidentiality obligations regarding information they receive from each other.",
+      "why_fair": "Ensures fairness when both sides are sharing sensitive information."
+    }
+  },
+  {
+    "id": "NDA004",
+    "clause_type": "Non-Compete Bundled with NDA",
+    "category": "Freelancer Freedom",
+    "risky_version": {
+      "pattern": "The NDA includes a broad non-compete clause preventing the receiving party from working in the same industry for multiple years after the agreement ends.",
+      "risk_level": "high",
+      "why_risky": "NDAs should protect information, not restrict someone's ability to work; bundling in a broad non-compete significantly limits future income opportunities."
+    },
+    "fair_version": {
+      "pattern": "The NDA focuses solely on confidentiality obligations and does not include unrelated restrictions like non-compete clauses.",
+      "why_fair": "Keeps the agreement focused on its actual purpose, protecting information, without overreaching into employment restrictions."
+    }
+  },
+  {
+    "id": "NDA005",
+    "clause_type": "Residual Knowledge Clause",
+    "category": "Freelancer Freedom",
+    "risky_version": {
+      "pattern": "The receiving party may not use any general knowledge, skills, or experience gained during the engagement in future work, even after the confidentiality period ends.",
+      "risk_level": "medium",
+      "why_risky": "This could prevent someone from using their own professional skills and general know-how in future roles, which goes beyond protecting actual confidential information."
+    },
+    "fair_version": {
+      "pattern": "The agreement includes a residuals clause allowing the receiving party to use general knowledge and skills retained in unaided memory, excluding specific confidential details.",
+      "why_fair": "Allows professionals to grow and apply general expertise while still protecting specific confidential information."
+    }
+  },
+  {
+    "id": "NDA006",
+    "clause_type": "Return or Destruction of Materials",
+    "category": "Obligations",
+    "risky_version": {
+      "pattern": "The agreement does not specify what happens to confidential materials after the engagement ends.",
+      "risk_level": "low",
+      "why_risky": "Without a clear process, confidential materials could remain in circulation indefinitely, creating ongoing risk for the disclosing party."
+    },
+    "fair_version": {
+      "pattern": "Upon termination of the agreement, the receiving party must return or destroy all confidential materials within a specified timeframe, with written confirmation.",
+      "why_fair": "Creates a clean, verifiable end point for handling sensitive materials."
+    }
+  },
+  {
+    "id": "NDA007",
+    "clause_type": "Remedies for Breach",
+    "category": "Risk Protection",
+    "risky_version": {
+      "pattern": "Any breach, no matter how minor, entitles the disclosing party to liquidated damages of a large fixed sum with no requirement to prove actual harm.",
+      "risk_level": "medium",
+      "why_risky": "Disproportionate penalties for minor or accidental breaches can create excessive financial risk unrelated to actual damages caused."
+    },
+    "fair_version": {
+      "pattern": "In the event of breach, the disclosing party may seek injunctive relief and damages proportionate to actual harm caused.",
+      "why_fair": "Ties remedies to the actual impact of a breach rather than imposing arbitrary penalties."
+    }
+  },
+  {
+    "id": "NDA008",
+    "clause_type": "Scope of Permitted Disclosure",
+    "category": "Obligations",
+    "risky_version": {
+      "pattern": "The receiving party may not disclose confidential information even when legally required to do so by a court order or government request.",
+      "risk_level": "medium",
+      "why_risky": "This could put the receiving party in an impossible position, forced to choose between violating the NDA or violating the law."
+    },
+    "fair_version": {
+      "pattern": "The receiving party may disclose confidential information when legally compelled to do so, provided they give the disclosing party prompt notice where legally permitted.",
+      "why_fair": "Acknowledges legal obligations take precedence while still protecting the disclosing party's interests where possible."
+    }
+  },
+  {
+    "id": "NDA009",
+    "clause_type": "Governing Law and Jurisdiction",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "The agreement does not specify a governing jurisdiction, leaving it unclear which laws apply in the event of a dispute.",
+      "risk_level": "low",
+      "why_risky": "Ambiguity about jurisdiction can make enforcement complicated and costly, especially across state or country lines."
+    },
+    "fair_version": {
+      "pattern": "The agreement specifies a clear governing law and jurisdiction for resolving any disputes.",
+      "why_fair": "Provides predictability and reduces legal complexity if a dispute arises."
+    }
+  },
+  {
+    "id": "NDA010",
+    "clause_type": "Independently Developed Information",
+    "category": "Freelancer Freedom",
+    "risky_version": {
+      "pattern": "The agreement does not exclude information that the receiving party independently develops or already knew prior to disclosure.",
+      "risk_level": "medium",
+      "why_risky": "Without this carve-out, the receiving party could be wrongly accused of misusing confidential information they developed entirely on their own."
+    },
+    "fair_version": {
+      "pattern": "The agreement excludes information that was already known to the receiving party, independently developed, or received from a third party without breach of confidentiality.",
+      "why_fair": "Standard, fair carve-outs that protect the receiving party from unfounded claims."
+    }
+  }
+]

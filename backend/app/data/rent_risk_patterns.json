@@ -1,0 +1,170 @@
+[
+  {
+    "id": "RA001",
+    "clause_type": "Security Deposit Return",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "The landlord may withhold the entire security deposit at their sole discretion without providing an itemized list of deductions.",
+      "risk_level": "high",
+      "why_risky": "Tenants have no way to verify or dispute deductions, and landlords may keep the full deposit without justification."
+    },
+    "fair_version": {
+      "pattern": "The landlord must return the security deposit within a specified period (e.g., 14-30 days) along with an itemized list of any deductions for damages beyond normal wear and tear.",
+      "why_fair": "Gives the tenant transparency and a clear timeline for getting their money back."
+    }
+  },
+  {
+    "id": "RA002",
+    "clause_type": "Maintenance Responsibility",
+    "category": "Obligations",
+    "risky_version": {
+      "pattern": "The tenant is responsible for all repairs and maintenance, including structural issues and major appliance failures, regardless of cause.",
+      "risk_level": "high",
+      "why_risky": "Tenants shouldn't bear the cost of structural or pre-existing issues that are the landlord's responsibility as property owner."
+    },
+    "fair_version": {
+      "pattern": "The landlord is responsible for structural repairs and major systems (plumbing, electrical, HVAC), while the tenant handles minor upkeep and damage they directly cause.",
+      "why_fair": "Divides responsibility based on who reasonably controls or benefits from each type of repair."
+    }
+  },
+  {
+    "id": "RA003",
+    "clause_type": "Entry Notice",
+    "category": "Tenant Rights",
+    "risky_version": {
+      "pattern": "The landlord may enter the property at any time without prior notice for any reason.",
+      "risk_level": "high",
+      "why_risky": "Violates the tenant's reasonable expectation of privacy and quiet enjoyment of the rented property."
+    },
+    "fair_version": {
+      "pattern": "The landlord must provide at least 24-48 hours' written notice before entering, except in genuine emergencies.",
+      "why_fair": "Balances the landlord's need for access with the tenant's right to privacy."
+    }
+  },
+  {
+    "id": "RA004",
+    "clause_type": "Rent Increase",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "The landlord may increase rent at any time during the lease term with no notice requirement or cap.",
+      "risk_level": "high",
+      "why_risky": "Tenants could face sudden, unaffordable rent hikes mid-lease with no ability to plan or budget."
+    },
+    "fair_version": {
+      "pattern": "Rent remains fixed for the duration of the lease term; any increase upon renewal requires at least 30-60 days' written notice.",
+      "why_fair": "Gives tenants predictability and time to plan for any change in cost."
+    }
+  },
+  {
+    "id": "RA005",
+    "clause_type": "Early Termination Penalty",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "If the tenant needs to terminate the lease early for any reason, they forfeit the full remaining rent for the lease term with no option to sublet.",
+      "risk_level": "high",
+      "why_risky": "This is disproportionate and doesn't account for the landlord's duty to re-rent the property and mitigate losses."
+    },
+    "fair_version": {
+      "pattern": "Early termination requires a reasonable notice period and a fee (e.g., one month's rent), and the tenant may sublet with landlord approval.",
+      "why_fair": "Balances the landlord's need for stability with the tenant's need for flexibility in life changes."
+    }
+  },
+  {
+    "id": "RA006",
+    "clause_type": "Habitability Standards",
+    "category": "Obligations",
+    "risky_version": {
+      "pattern": "The lease does not guarantee the property will be maintained in a habitable condition, and the tenant waives the right to withhold rent for unresolved issues.",
+      "risk_level": "high",
+      "why_risky": "This waives basic tenant protections and could leave renters stuck in unsafe or unlivable conditions with no recourse."
+    },
+    "fair_version": {
+      "pattern": "The landlord guarantees the property meets basic habitability standards, and the tenant has a defined process to request repairs with a reasonable response time.",
+      "why_fair": "Ensures the property remains livable and gives tenants a clear path to resolve issues."
+    }
+  },
+  {
+    "id": "RA007",
+    "clause_type": "Late Rent Penalty",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "A late fee of 10% of monthly rent plus $25/day is charged starting the day after rent is due, with no grace period.",
+      "risk_level": "medium",
+      "why_risky": "Excessive late fees can compound quickly and are disproportionate to the actual cost of a late payment."
+    },
+    "fair_version": {
+      "pattern": "A grace period of 3-5 days is provided before a reasonable, fixed late fee (e.g., 5% of rent) applies.",
+      "why_fair": "Still incentivizes timely payment while accounting for occasional short delays."
+    }
+  },
+  {
+    "id": "RA008",
+    "clause_type": "Subletting Rights",
+    "category": "Tenant Rights",
+    "risky_version": {
+      "pattern": "Subletting is strictly prohibited under all circumstances, even with landlord consent.",
+      "risk_level": "low",
+      "why_risky": "This removes any flexibility for the tenant if their circumstances change and they need to relocate temporarily."
+    },
+    "fair_version": {
+      "pattern": "Subletting is allowed with prior written consent from the landlord, which shall not be unreasonably withheld.",
+      "why_fair": "Gives tenants a reasonable path to flexibility while still letting landlords vet new occupants."
+    }
+  },
+  {
+    "id": "RA009",
+    "clause_type": "Automatic Lease Renewal",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "The lease automatically renews for a full additional year unless the tenant provides written notice at least 90 days in advance.",
+      "risk_level": "medium",
+      "why_risky": "A long notice window makes it easy for tenants to miss the deadline and get locked into another full year unintentionally."
+    },
+    "fair_version": {
+      "pattern": "The lease converts to a month-to-month arrangement after the term ends unless either party gives 30 days' notice to terminate or renew.",
+      "why_fair": "Avoids trapping tenants in long renewal commitments while still giving both sides flexibility."
+    }
+  },
+  {
+    "id": "RA010",
+    "clause_type": "Liability for Property Damage",
+    "category": "Risk Protection",
+    "risky_version": {
+      "pattern": "The tenant is liable for all damage to the property, including damage caused by natural disasters, fire, or other events outside their control.",
+      "risk_level": "high",
+      "why_risky": "Tenants shouldn't be financially responsible for damage from events they had no control over; this is typically covered by the landlord's insurance."
+    },
+    "fair_version": {
+      "pattern": "The tenant is liable only for damage caused by their own negligence or misuse; damage from natural disasters or normal wear and tear is the landlord's responsibility.",
+      "why_fair": "Aligns liability with fault and typical insurance coverage expectations."
+    }
+  },
+  {
+    "id": "RA011",
+    "clause_type": "Utility Responsibility Clarity",
+    "category": "Obligations",
+    "risky_version": {
+      "pattern": "The lease does not specify which utilities are included in rent versus paid separately by the tenant.",
+      "risk_level": "low",
+      "why_risky": "Ambiguity can lead to disputes and unexpected costs for the tenant after moving in."
+    },
+    "fair_version": {
+      "pattern": "The lease clearly lists which utilities (water, electricity, gas, internet) are included in rent and which are the tenant's responsibility.",
+      "why_fair": "Prevents billing surprises and sets clear expectations from the start."
+    }
+  },
+  {
+    "id": "RA012",
+    "clause_type": "Dispute Resolution",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "The lease does not specify a dispute resolution process, requiring the tenant to pursue costly court action for any disagreement.",
+      "risk_level": "low",
+      "why_risky": "Without a defined process, resolving disputes can be slow and expensive for tenants."
+    },
+    "fair_version": {
+      "pattern": "The lease specifies mediation as a first step before pursuing formal legal action, and names the governing jurisdiction.",
+      "why_fair": "Provides a faster, lower-cost path to resolving disagreements."
+    }
+  }
+]

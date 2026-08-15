@@ -37,7 +37,7 @@ def retrieve_similar_pattern(clause_text: str, contract_type: str = "freelance",
 
     return matches
 
-
+# Jo similar patterns mil gaye hain, unko LLM ko dekar actual user ke clause ka final decision karwana.
 def analyze_clause(clause_title: str, clause_text: str, contract_type: str = "freelance"):
     """
     Analyzes a single clause: retrieves similar known patterns, then asks the LLM

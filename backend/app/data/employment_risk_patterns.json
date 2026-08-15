@@ -1,0 +1,142 @@
+[
+  {
+    "id": "EMP001",
+    "clause_type": "At-Will Termination Without Notice",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "The employer may terminate employment at any time, for any reason or no reason, with no notice period or severance, while the employee must give 30-60 days' notice to resign.",
+      "risk_level": "high",
+      "why_risky": "The imbalance leaves the employee financially vulnerable to sudden job loss while restricting their own ability to leave freely."
+    },
+    "fair_version": {
+      "pattern": "Both employer and employee are required to provide a reasonable, symmetrical notice period (e.g., 2-4 weeks) before ending employment, except in cases of serious misconduct.",
+      "why_fair": "Creates balanced expectations and gives both sides time to plan for the transition."
+    }
+  },
+  {
+    "id": "EMP002",
+    "clause_type": "Non-Compete Scope and Duration",
+    "category": "Freelancer Freedom",
+    "risky_version": {
+      "pattern": "The employee may not work for any company in the same broad industry, anywhere in the country, for 3 years after leaving the company.",
+      "risk_level": "high",
+      "why_risky": "Overly broad geographic scope and long duration can effectively prevent someone from earning a living in their field."
+    },
+    "fair_version": {
+      "pattern": "The non-compete is limited to direct competitors, within a reasonable geographic area, for a period of 6-12 months after employment ends.",
+      "why_fair": "Protects legitimate business interests while still allowing the employee to find work in their field."
+    }
+  },
+  {
+    "id": "EMP003",
+    "clause_type": "Overtime Compensation",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "The employee is expected to work unlimited overtime hours as needed with no additional compensation, regardless of role or local labor laws.",
+      "risk_level": "high",
+      "why_risky": "This may violate labor laws and places excessive, unpaid burden on the employee's time and wellbeing."
+    },
+    "fair_version": {
+      "pattern": "Overtime hours are compensated according to applicable labor law, either through additional pay or compensatory time off, and are limited to reasonable amounts.",
+      "why_fair": "Ensures fair compensation for extra work and protects employee wellbeing."
+    }
+  },
+  {
+    "id": "EMP004",
+    "clause_type": "Intellectual Property Assignment Scope",
+    "category": "Ownership Rights",
+    "risky_version": {
+      "pattern": "All intellectual property the employee creates at any time during their employment, including on personal time and unrelated to the company's business, belongs to the employer.",
+      "risk_level": "high",
+      "why_risky": "This claims ownership over personal projects and side work that have nothing to do with the employer, which is an overreach."
+    },
+    "fair_version": {
+      "pattern": "IP assignment applies only to work created within the scope of employment, using company resources, or directly related to the company's business.",
+      "why_fair": "Reasonably protects the employer's business interests without claiming ownership of the employee's unrelated personal work."
+    }
+  },
+  {
+    "id": "EMP005",
+    "clause_type": "Severance Pay",
+    "category": "Payment Protection",
+    "risky_version": {
+      "pattern": "The contract makes no provision for severance pay under any circumstances, including layoffs unrelated to performance.",
+      "risk_level": "medium",
+      "why_risky": "Employees terminated through no fault of their own (e.g., company restructuring) are left with no financial cushion during the job search."
+    },
+    "fair_version": {
+      "pattern": "The employee is entitled to severance pay (e.g., 2-4 weeks per year of service) if terminated without cause, such as during layoffs.",
+      "why_fair": "Provides a reasonable financial buffer for employees let go through no fault of their own."
+    }
+  },
+  {
+    "id": "EMP006",
+    "clause_type": "Confidentiality Scope",
+    "category": "Freelancer Freedom",
+    "risky_version": {
+      "pattern": "The employee must keep confidential not just company secrets but also their own salary, working conditions, and general industry knowledge indefinitely.",
+      "risk_level": "medium",
+      "why_risky": "Restricting discussion of one's own salary may violate labor laws in many jurisdictions, and indefinite scope is overly broad."
+    },
+    "fair_version": {
+      "pattern": "Confidentiality obligations are limited to genuine trade secrets and proprietary business information, for a reasonable period, and do not restrict discussion of one's own compensation.",
+      "why_fair": "Protects legitimate business interests without overreaching into employees' personal rights."
+    }
+  },
+  {
+    "id": "EMP007",
+    "clause_type": "Probationary Period Terms",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "The probationary period is undefined and can be extended indefinitely at the employer's discretion, during which the employee has no job security or benefits.",
+      "risk_level": "medium",
+      "why_risky": "An indefinite probation period creates ongoing uncertainty and can be used to delay benefits or protections unfairly."
+    },
+    "fair_version": {
+      "pattern": "The probationary period is clearly defined (e.g., 90 days) with a specific end date, after which standard employment terms and benefits apply.",
+      "why_fair": "Gives the employee a clear, predictable timeline for job security and benefits eligibility."
+    }
+  },
+  {
+    "id": "EMP008",
+    "clause_type": "Dispute Resolution and Arbitration",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "The employee waives their right to pursue any claims in court, including class action lawsuits, and must resolve all disputes through employer-selected arbitration.",
+      "risk_level": "medium",
+      "why_risky": "Mandatory arbitration with employer-selected arbitrators can be biased and removes the employee's access to public legal remedies."
+    },
+    "fair_version": {
+      "pattern": "Disputes are resolved through mutually agreed mediation or arbitration with a neutral third party, without waiving statutory rights where not legally permitted.",
+      "why_fair": "Provides a fair, balanced process for resolving disagreements."
+    }
+  },
+  {
+    "id": "EMP009",
+    "clause_type": "Benefits and Leave Entitlement",
+    "category": "Obligations",
+    "risky_version": {
+      "pattern": "The contract does not specify any paid leave, sick days, or benefits, leaving these entirely to informal discretion.",
+      "risk_level": "medium",
+      "why_risky": "Without clearly stated entitlements, employees have no guaranteed time off and no way to enforce expectations."
+    },
+    "fair_version": {
+      "pattern": "The contract clearly states paid leave, sick day, and benefits entitlements in line with company policy and applicable labor law.",
+      "why_fair": "Gives employees clarity and a guaranteed baseline of protections."
+    }
+  },
+  {
+    "id": "EMP010",
+    "clause_type": "Termination for Cause Definition",
+    "category": "Contract Fairness",
+    "risky_version": {
+      "pattern": "\"Cause\" for immediate termination is left undefined, giving the employer unlimited discretion to deny severance or benefits by claiming cause.",
+      "risk_level": "high",
+      "why_risky": "Vague definitions of cause can be used to unfairly deny an employee's earned benefits or severance."
+    },
+    "fair_version": {
+      "pattern": "\"Cause\" is clearly defined (e.g., gross misconduct, repeated policy violations after warning) so both parties understand what justifies immediate termination.",
+      "why_fair": "Prevents the term from being used arbitrarily to avoid standard termination obligations."
+    }
+  }
+]
